@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profilo Technologies | Company Overview</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>Profilo Technologies</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#tech">Tech Stack</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h2>Building Digital Solutions for Modern Businesses</h2>
+    <p>Reliable, scalable and secure web applications</p>
+    <button onclick="loadCompany()">View Company Details</button>
+  </section>
+
+  <section id="about" class="section card">
+    <h2>About Company</h2>
+    <p id="aboutText">Click the button above to load company details.</p>
+  </section>
+
+  <section id="services" class="section card">
+    <h2>Our Services</h2>
+    <ul id="servicesList"></ul>
+  </section>
+
+  <section id="tech" class="section card">
+    <h2>Technology Stack</h2>
+    <ul id="techList"></ul>
+  </section>
+
+  <section id="contact" class="section card">
+    <h2>Contact</h2>
+    <p>Email: <span id="emailText"></span></p>
+    <p>Location: <span id="locationText"></span></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Profilo Technologies. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
